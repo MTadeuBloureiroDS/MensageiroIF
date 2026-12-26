@@ -44,6 +44,7 @@ Durante o desenvolvimento, foram trabalhados conceitos como:
 
 ## Estrutura do projeto
 
+```text
 MensageiroIF/
 ├── Cliente/
 ├── Servidor/
@@ -51,7 +52,7 @@ MensageiroIF/
 │   └── MensageiroIF.biblioteca/
 ├── MensageiroIF.Testes/
 └── MensageiroIF.sln
-
+```
 
 ## Observações
 
